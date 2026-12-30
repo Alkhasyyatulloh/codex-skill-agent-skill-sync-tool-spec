@@ -1,5 +1,10 @@
 # Agent Skill Sync Tool Spec Skill for ChatGPT/Codex
 
+![MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 An agent skill sync tool spec skill for ChatGPT/Codex that specifies a tool that syncs skills, agents, and MCP configs to all AI CLI tools with one command.
 
 This agent skill sync tool spec is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable agent skill sync tool spec workflow instead of improvising each time.
